@@ -1,0 +1,50 @@
+[
+  {
+    "company": "Infosys",
+    "signal_type": "numeric_hiring_signal",
+    "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdUVMVEFSNWdISEthR1gxQzcyY3UtSkdNZkpHaWpqOU5hWVY4dGNwU3hTLWJmZDBkZUlYMVNCVTF1MmNTRkkzczhzS0FGNlg1OVlHd2FjdVBva29adWpMT1dUTTYxU190YkhIQm93aUtSeC1uWHhOd3V5MW5RSHVJcFk2ME1zOUlxcE8xbl9TY1VLRE9Ca3BNNnJCNl9xUEJSOU1lUTZBRFRaM3dZaUR3VDBQLW5seVpJRk9nSTNrbXZzNmd6MTJKRVIyQkZyUXd4RHFxRHRwZm9FTDU1M0NON3VaTmdxNWZjczJqTlRvVlJ4TU5aZ1J5ZdIB_gFBVV95cUxQQnFsOHM3YnIyeW9MU05PT2VtSnFOcWdLNVNuRlAtUkxyN0tZNTNleHpnTEJDd0dvdzJnUHlkOFF4YkxDRnV0ODBQZnc4amFzczJxdFBJb3ZPNU9YMVV0T1FrSUU3MHJBNm9GdEdqVXFobERsYzRodzQ2UXFCMEpLNlIteXRuZHhoU0tQMjVDa0gzYXRGVkl4OEhxY1U5NC1keU15TXJGTVc3anZma05DOE9vVDR2YnltUk5PRFBBN1U2UlNuNXhodTNNMmI3WGJndTRnT1dPQ2dDdE5oQ2RPcDIwNmdZTmhiQm9wbV96QlR1aTJXcnJ4YjVwd0V4dw?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+    "matched_keywords": [
+      "hiring",
+      "20000+"
+    ],
+    "signal_score": 54,
+    "detected_at": "2026-07-09T03:12:49.981142+00:00",
+    "reason": "matched hiring keyword(s) 'hiring'; found numeric hiring figure '20000+' in the text; at least one keyword appeared in the headline, which raised confidence. Final score: 54."
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNLTBLenJRWTJtN3RvUDBGbEZDcGl4dHpKUzRFcVV4cERuLWNkQnZkcHd1dVRmQVg3UVU4YkdEOW12Q2EtcnZGZjdrdFhPeEU5Wmt2OEpqTHVaZU1QLUVCdFJSMG1HWDVWOFlSamhBUmtKOWRvRGR6UnNUNkhKNUtQYW1xbHVDY1hhZjdDdWNCeHBPem5iQXlYbktNUDZvUTk0aHRNd0h0UllWNDNMZ2pHWVFfUWF3cnRmc0dLN3JjSDBNOVdJckpNT1VMeGpySlFfSFRaVG5tR0FzaXUtM25icHVFOF9wTXJBYmF2ZGxJOVc3dngteGhldU1YN3Z0bFFyT0E?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+    "matched_keywords": [
+      "mass hiring",
+      "hiring"
+    ],
+    "signal_score": 41,
+    "detected_at": "2026-07-09T03:12:52.557272+00:00",
+    "reason": "matched hiring keyword(s) 'mass hiring', 'hiring'; at least one keyword appeared in the headline, which raised confidence; article age reduced confidence (recency factor 0.83). Final score: 41."
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEo2MFhkM2tCRklVeE9nOEZ6SmNvckhsbW44Q19yNHpCLVlMWmJRcjZMMEtNSlNTNlVFY1lidEYycy1LRFVBeGV1UWZyd190cjVZOGpXUU40bDd2QWEtVVBIbjluWUhfd2hWc2gwdEFMT2hKM0ttVEZmbUhjUGJobDlqZzNoM29JUEFXYXpQM2Z3SEszTG04YzlYRXR6b3IxWHJ5cmlDTVdGeWgtNTl0eDZOMzh5dw?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+    "matched_keywords": [
+      "mass hiring",
+      "hiring"
+    ],
+    "signal_score": 48,
+    "detected_at": "2026-07-09T03:12:59.550987+00:00",
+    "reason": "matched hiring keyword(s) 'mass hiring', 'hiring'; at least one keyword appeared in the headline, which raised confidence. Final score: 48."
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "campus_drive",
+    "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN0plSUxNWHJ2OGtmUi1qV2IxcHE5bmc0MVg0aTBvVkpHT1p6Zi10Mm1xYU5mSXFvVnd0R29CYmtzNUQ5TGFzbkRaeUJOZ2poTXZCbDVRaWpCZGJ0NzFDZ0hadUVtNWpHYUQ3Q1A3b180UkRfekJKQ0FyQ1VEVDFvVV9kdVQyNGlkY0FEcVlEdzFHN3AzeXg1MktvNm1ZXzRoelp3NU1sMDNKS3NJSndSRlR4bzV3SmQ1VF9DUDZmM19MWktCLXBJdFJhSG10X1JEc2hBdFF30gHbAUFVX3lxTFBWbS1RejlfUDlUTmFHbi1NY1hWNzk2cjlFTldUV2dyN1JWMVMzc2tSeW9jMktQLVNjNXJzeFFPT3ZrSm1wX0NOcUNQbVcwVHZ5R2JFZWxCQ0FVVXE1Y1hFQ2lOanFiem9hM2cwZVMzMVc0VF9qcmsxbzhZNmtJV3Y1cndiekhfQ0FfM0J6anZPMDVCcXFtNXpXa1UyMFptU0w2RjVEcWJQT2pUMWhrVVFqQVJmbDVLOFVJcjFFS1c3bXRjaUZVMnhuTG9SMFo4VGx3aWhwcDhkSjBUMA?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+    "matched_keywords": [
+      "campus hiring",
+      "hiring"
+    ],
+    "signal_score": 35,
+    "detected_at": "2026-07-09T03:13:05.430689+00:00",
+    "reason": "matched hiring keyword(s) 'campus hiring', 'hiring'; at least one keyword appeared in the headline, which raised confidence; article age reduced confidence (recency factor 0.83). Final score: 35."
+  }
+]
